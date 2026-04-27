@@ -1,0 +1,50 @@
+{% extends 'base/base.html' %}
+{% block title %}Accueil{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="bg-success text-white py-5">
+    <div class="container text-center py-4">
+        <h1 class="display-4 fw-bold mb-3">
+            <i class="fa-solid fa-utensils me-3"></i>SimpliCulinary
+        </h1>
+        <p class="lead mb-4">Découvrez notre sélection de produits culinaires de qualité, pensés pour les passionnés de cuisine.</p>
+        <a href="{% url 'products_list' %}" class="btn btn-light btn-lg px-5">
+            <i class="fa-solid fa-store me-2"></i>Voir nos produits
+        </a>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="container my-5">
+    <div class="row text-center g-4">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-truck-fast fa-3x text-success mb-3"></i>
+                    <h5 class="card-title">Livraison rapide</h5>
+                    <p class="card-text text-muted">Recevez vos produits sous 48h partout au Maroc.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-star fa-3x text-success mb-3"></i>
+                    <h5 class="card-title">Qualité garantie</h5>
+                    <p class="card-text text-muted">Tous nos produits sont sélectionnés avec soin.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-headset fa-3x text-success mb-3"></i>
+                    <h5 class="card-title">Support 7j/7</h5>
+                    <p class="card-text text-muted">Notre équipe est disponible pour vous aider.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

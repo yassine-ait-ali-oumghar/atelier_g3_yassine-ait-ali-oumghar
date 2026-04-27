@@ -1,0 +1,33 @@
+{% extends 'base/base.html' %}
+{% block title %}Supprimer l'article{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">
+                        <i class="fa-solid fa-triangle-exclamation me-2"></i>Confirmer la suppression
+                    </h5>
+                </div>
+                <div class="card-body text-center py-4">
+                    <i class="fa-solid fa-trash fa-3x text-danger mb-3"></i>
+                    <p class="fs-5">Voulez-vous vraiment supprimer
+                        <strong>{{ object.product.name }}</strong> du panier ?
+                    </p>
+                    <form method="post" class="d-flex justify-content-center gap-3 mt-4">
+                        {% csrf_token %}
+                        <a href="{% url 'cart_detail' %}" class="btn btn-secondary px-4">
+                            <i class="fa-solid fa-xmark me-2"></i>Annuler
+                        </a>
+                        <button type="submit" class="btn btn-danger px-4">
+                            <i class="fa-solid fa-trash me-2"></i>Supprimer
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
